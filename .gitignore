@@ -1,0 +1,17 @@
+# macOS files
+.DS_Store
+
+# Tableau temporary files
+~*
+.~*
+*.twbr
+*.tmp
+*.log
+
+# VS Code settings
+.vscode/
+
+# Raw data and private customer information
+data/
+*.twbx
+*.hyper
